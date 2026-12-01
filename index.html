@@ -57,13 +57,22 @@ h2{font-family:'Playfair Display',serif;font-size:clamp(1.8rem,4vw,2.5rem);text-
 footer{padding:30px 0;text-align:center;color:var(--muted);font-size:.9rem}
 .wa{position:fixed;right:18px;bottom:18px;width:56px;height:56px;border-radius:50%;background:#25d366;display:flex;align-items:center;justify-content:center;box-shadow:0 6px 20px rgba(0,0,0,.2);z-index:20}
 .wa svg{width:30px;height:30px;fill:#fff}
+.samples .card{padding:0;overflow:hidden;display:flex;flex-direction:column;transition:transform .2s}
+.samples .card:hover{transform:translateY(-4px)}
+.samples .thumb{height:170px;display:flex;flex-direction:column;align-items:center;justify-content:center;color:#fff;text-align:center;padding:16px}
+.samples .thumb .e{font-size:2.6rem;line-height:1}
+.samples .thumb b{font-size:1.25rem;margin-top:8px}
+.samples .thumb small{opacity:.85}
+.samples .body{padding:20px 22px 22px;display:flex;flex-direction:column;flex:1}
+.samples .body p{flex:1}
+.samples .go{margin-top:14px;font-weight:600;color:var(--brand)}
 @media(max-width:700px){.links{display:none}}
 </style>
 </head>
 <body>
 <header><div class="wrap"><nav>
   <a href="#" class="logo"><img src="logo.png" alt="Digital Doorway logo" width="34" height="34">Digital Doorway</a>
-  <div class="links"><a href="#services">Services</a><a href="#how">How it works</a><a href="#why">Why us</a><a href="#contact">Contact</a></div>
+  <div class="links"><a href="#services">Services</a><a href="#work">Our work</a><a href="#how">How it works</a><a href="#why">Why us</a><a href="#contact">Contact</a></div>
   <a href="https://wa.me/919897075136?text=Hi%20Digital%20Doorway%2C%20I%20want%20a%20website" class="btn btn-primary">WhatsApp us</a>
 </nav></div></header>
 
@@ -89,6 +98,19 @@ footer{padding:30px 0;text-align:center;color:var(--muted);font-size:.9rem}
       <ul><li>Couple story and photo gallery</li><li>Haldi, mehendi, sangeet, shaadi schedule</li><li>Venue map and directions</li><li>Countdown to the big day</li></ul></div>
     <div class="card"><div class="ic">🎉</div><h3>Function and event pages</h3><p>Birthdays, griha pravesh, anniversaries, college fests and community events.</p>
       <ul><li>Event details in one place</li><li>RSVP so you know who's coming</li><li>Share easily on WhatsApp and Instagram</li></ul></div>
+  </div>
+</div></section>
+
+<section id="work"><div class="wrap">
+  <h2>Our work / Samples</h2>
+  <p class="sub">Open these on your phone. Every button works: call, WhatsApp, maps, RSVP. Yours can look like this too.</p>
+  <div class="grid samples">
+    <a class="card" href="samples/cafe/"><div class="thumb" style="background:radial-gradient(circle at 80% 10%,#6b3a1e,#2b1a12)"><span class="e">☕</span><b>Chai Adda</b><small>Cafe · Viman Nagar, Pune</small></div>
+      <div class="body"><h3>Cafe &amp; restaurant website</h3><p>Menu with sections, gallery, opening hours, Google Maps, tap-to-call and WhatsApp ordering, Google reviews.</p><span class="go">View sample →</span></div></a>
+    <a class="card" href="samples/clinic/"><div class="thumb" style="background:linear-gradient(135deg,#11897e,#0b5e57)"><span class="e">🩺</span><b>Dr. Sharma's Family Clinic</b><small>Clinic · Pimpri, Pune</small></div>
+      <div class="body"><h3>Clinic &amp; doctor website</h3><p>Doctor profile, services, OPD timings, WhatsApp appointment booking, map, emergency call button, Hindi/English toggle.</p><span class="go">View sample →</span></div></a>
+    <a class="card" href="samples/wedding/"><div class="thumb" style="background:radial-gradient(circle at 50% 0%,#9b2337,#5a0f1c 60%,#2c060d)"><span class="e">💍</span><b>Rohan weds Priya</b><small>Wedding invitation</small></div>
+      <div class="body"><h3>Wedding invite website</h3><p>Countdown, love story, haldi to shaadi with dress codes, venue maps, WhatsApp RSVP, gallery and music.</p><span class="go">View sample →</span></div></a>
   </div>
 </div></section>
 
