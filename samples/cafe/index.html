@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Chai Adda · Viman Nagar, Pune</title>
+<meta name="description" content="Chai Adda, Viman Nagar: cutting chai, bun maska, Maggi and good conversations. Open all day near Phoenix Marketcity, Pune. (Sample website by Digital Doorway)">
+<meta name="theme-color" content="#2b1a12">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>☕</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fbf4ea;--ink:#2b1a12;--tea:#b5651d;--cream:#f3e3cc;--leaf:#3f6b3a;--muted:#7a6050;--card:#fffdf9}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'DM Sans',system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55;-webkit-font-smoothing:antialiased;padding-bottom:84px}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:980px;margin:0 auto;padding:0 20px}
+h1,h2,h3{font-family:'Fraunces',serif;line-height:1.1}
+/* top bar */
+.top{position:sticky;top:0;z-index:30;background:rgba(43,26,18,.94);backdrop-filter:blur(10px);color:var(--cream)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;height:56px}
+.brand{font-family:'Fraunces',serif;font-weight:800;font-size:1.25rem;letter-spacing:.3px}
+.brand b{color:#f0a04b}
+.top nav{display:flex;gap:18px;font-size:.9rem;opacity:.9}
+.open-pill{font-size:.72rem;font-weight:700;padding:5px 10px;border-radius:99px;background:#3f6b3a;color:#e9f5e4;white-space:nowrap}
+.open-pill.closed{background:#7a2e1f;color:#ffe3dc}
+@media(max-width:720px){.top nav{display:none}}
+/* hero */
+.hero{position:relative;overflow:hidden;color:var(--cream);background:radial-gradient(120% 80% at 80% 10%,#6b3a1e 0%,#2b1a12 55%,#1a0f0a 100%);padding:56px 0 70px}
+.steam{position:absolute;right:-10px;top:30px;width:260px;opacity:.9}
+.steam path{fill:none;stroke:rgba(243,227,204,.18);stroke-width:5;stroke-linecap:round;stroke-dasharray:12 14;animation:rise 3.5s linear infinite}
+.steam path:nth-child(2){animation-delay:-1.2s}.steam path:nth-child(3){animation-delay:-2.3s}
+@keyframes rise{to{stroke-dashoffset:-104}}
+.kicker{display:inline-flex;gap:8px;align-items:center;font-size:.8rem;letter-spacing:2px;text-transform:uppercase;color:#f0a04b;font-weight:700;margin-bottom:14px}
+.hero h1{font-size:clamp(2.6rem,11vw,5rem);font-weight:800;margin-bottom:14px;max-width:11ch}
+.hero h1 em{font-style:italic;color:#f0a04b}
+.hero p{max-width:30rem;color:#e7d3b8;font-size:1.05rem;margin-bottom:26px}
+.cup{position:relative;width:150px;height:150px;margin:8px 0 26px}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:13px 20px;border-radius:14px;font-weight:700;font-size:.98rem;transition:transform .15s}
+.btn:active{transform:scale(.97)}
+.btn-wa{background:#25d366;color:#08331a}
+.btn-call{background:var(--cream);color:var(--ink)}
+.btn-line{border:1.5px solid rgba(243,227,204,.5);color:var(--cream)}
+.btn svg{width:20px;height:20px}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:26px}
+.chips span{font-size:.8rem;padding:6px 12px;border-radius:99px;background:rgba(243,227,204,.1);border:1px solid rgba(243,227,204,.18)}
+/* sections */
+section{padding:62px 0}
+.eyebrow{color:var(--tea);font-weight:700;text-transform:uppercase;letter-spacing:2px;font-size:.75rem;margin-bottom:8px}
+h2{font-size:clamp(2rem,7vw,2.8rem);margin-bottom:10px}
+.lead{color:var(--muted);max-width:34rem;margin-bottom:28px}
+/* menu */
+.tabs{display:flex;gap:8px;overflow-x:auto;padding-bottom:6px;margin:0 -20px 22px;padding-left:20px;padding-right:20px;scrollbar-width:none}
+.tabs::-webkit-scrollbar{display:none}
+.tab{flex:0 0 auto;border:1.5px solid #e2cdb2;background:var(--card);color:var(--ink);padding:9px 16px;border-radius:99px;font:600 .9rem 'DM Sans',sans-serif;cursor:pointer}
+.tab.on{background:var(--ink);color:var(--cream);border-color:var(--ink)}
+.menu-panel{display:none;animation:fade .35s ease}
+.menu-panel.on{display:block}
+@keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.items{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px}
+.item{display:flex;gap:14px;align-items:flex-start;background:var(--card);border:1px solid #efdfca;border-radius:18px;padding:14px}
+.item .em{flex:0 0 52px;height:52px;border-radius:14px;display:grid;place-items:center;font-size:1.6rem;background:var(--cream)}
+.item h3{font-family:'DM Sans',sans-serif;font-size:1rem;font-weight:700;display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.item p{font-size:.88rem;color:var(--muted)}
+.veg{width:14px;height:14px;border:1.5px solid #2f8a3b;border-radius:3px;display:inline-grid;place-items:center}
+.veg:after{content:"";width:6px;height:6px;border-radius:50%;background:#2f8a3b}
+.badge{font-size:.68rem;font-weight:700;padding:2px 8px;border-radius:99px;background:#fde6cf;color:#9b4a0f}
+/* gallery */
+.gallery{display:grid;grid-template-columns:repeat(2,1fr);grid-auto-rows:150px;gap:10px}
+@media(min-width:720px){.gallery{grid-template-columns:repeat(4,1fr);grid-auto-rows:190px}}
+.ph{position:relative;border-radius:20px;overflow:hidden;display:flex;align-items:flex-end;padding:12px;color:#fff;font-weight:700;font-size:.85rem;box-shadow:inset 0 -60px 60px -30px rgba(0,0,0,.45)}
+.ph .big{position:absolute;inset:0;display:grid;place-items:center;font-size:3.6rem;filter:drop-shadow(0 8px 14px rgba(0,0,0,.3))}
+.ph span{position:relative}
+.ph.tall{grid-row:span 2}.ph.wide{grid-column:span 2}
+.g1{background:radial-gradient(circle at 30% 30%,#f0a04b,#8a3d12)}
+.g2{background:linear-gradient(160deg,#3f6b3a,#1d3a1b)}
+.g3{background:linear-gradient(135deg,#f6d6a8,#c47c3b)}
+.g4{background:radial-gradient(circle at 70% 20%,#ffb37a,#5b2a16)}
+.g5{background:linear-gradient(160deg,#2b1a12,#6b3a1e)}
+.g6{background:linear-gradient(135deg,#e7b98a,#9b5a2a)}
+/* timings */
+.dark{background:var(--ink);color:var(--cream)}
+.dark .lead{color:#d6bf9f}
+.dark .eyebrow{color:#f0a04b}
+.hours{display:grid;gap:10px;max-width:520px}
+.hrow{display:flex;justify-content:space-between;padding:14px 18px;border-radius:14px;background:rgba(243,227,204,.07);border:1px solid rgba(243,227,204,.12)}
+.hrow.today{background:#f0a04b;color:var(--ink);font-weight:700}
+.two{display:grid;gap:30px}
+@media(min-width:820px){.two{grid-template-columns:1fr 1fr;align-items:start}}
+.map{border-radius:22px;overflow:hidden;border:1px solid rgba(243,227,204,.2);aspect-ratio:4/3;background:#3a2519}
+.map iframe{width:100%;height:100%;border:0;display:block}
+.addr{margin-top:14px;font-size:.95rem;color:#e7d3b8}
+/* reviews */
+.rev{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));margin-bottom:24px}
+.quote{background:var(--card);border:1px solid #efdfca;border-radius:18px;padding:18px}
+.stars{color:#f5a623;letter-spacing:2px;margin-bottom:6px}
+.quote p{font-size:.95rem}
+.quote small{display:block;margin-top:8px;color:var(--muted)}
+.gcta{display:flex;flex-direction:column;align-items:center;text-align:center;gap:12px;background:linear-gradient(135deg,#fff,#fdf0de);border:1.5px dashed #e0b98c;border-radius:22px;padding:26px}
+.gcta .score{font-family:'Fraunces',serif;font-size:2.6rem;font-weight:800}
+.btn-g{background:#fff;border:1.5px solid #dadce0;color:#202124}
+/* footer + bottom bar */
+footer{padding:34px 0 20px;text-align:center;color:var(--muted);font-size:.85rem}
+footer .dd{display:inline-block;margin-top:10px;padding:8px 14px;border-radius:99px;background:#efe2d0;color:var(--ink);font-weight:600}
+.bar{position:fixed;left:0;right:0;bottom:0;z-index:40;display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:rgba(251,244,234,.96);backdrop-filter:blur(10px);border-top:1px solid #ead8c0}
+.bar .btn{justify-content:center}
+.bar .btn-call{background:var(--ink);color:var(--cream)}
+@media(min-width:820px){.bar{left:auto;right:20px;bottom:20px;border-radius:20px;border:1px solid #ead8c0;width:380px;box-shadow:0 10px 30px rgba(0,0,0,.15)}}
+.reveal{opacity:0;transform:translateY(18px);transition:all .6s ease}
+.reveal.in{opacity:1;transform:none}
+</style>
+</head>
+<body>
+
+<header class="top"><div class="wrap">
+  <a class="brand" href="#">Chai <b>Adda</b></a>
+  <nav><a href="#menu">Menu</a><a href="#gallery">Gallery</a><a href="#visit">Visit</a><a href="#reviews">Reviews</a></nav>
+  <span class="open-pill" id="openPill">● Open now</span>
+</div></header>
+
+<section class="hero">
+  <svg class="steam" viewBox="0 0 200 220" aria-hidden="true"><path d="M60 210c-30-40 30-60 0-100s30-60 0-100"/><path d="M100 210c-30-40 30-60 0-100s30-60 0-100"/><path d="M140 210c-30-40 30-60 0-100s30-60 0-100"/></svg>
+  <div class="wrap" style="position:relative">
+    <div class="kicker">☕ Viman Nagar · Pune</div>
+    <h1>Ek cutting, <em>aur</em> thodi baatein.</h1>
+    <p>Kadak masala chai, butter-soaked bun maska and the best Maggi on this side of Airport Road. Your everyday adda, since 2019.</p>
+    <div class="btns">
+      <a class="btn btn-wa" href="https://wa.me/919897075136?text=Hi%20Chai%20Adda!%20I%27d%20like%20to%20order%3A%0A1.%20" target="_blank" rel="noopener"><svg viewBox="0 0 32 32" fill="currentColor"><path d="M16 3C9 3 3.3 8.6 3.3 15.6c0 2.2.6 4.4 1.7 6.3L3 29l7.3-1.9c1.8 1 3.8 1.5 5.8 1.5 7 0 12.7-5.7 12.7-12.6S23 3 16 3zm5.8 15.3c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7.1c-.3-.2-1.4-.5-2.6-1.6-1-.9-1.6-1.9-1.8-2.2s0-.5.1-.6l.5-.6c.2-.2.2-.4.3-.6s0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4s-1.2 1.1-1.2 2.8 1.2 3.2 1.4 3.5c.2.2 2.4 3.6 5.7 5 2.8 1.1 3.4.9 4 .8.6-.1 1.9-.8 2.2-1.5.3-.8.3-1.4.2-1.5-.1-.2-.3-.3-.6-.4z"/></svg>Order on WhatsApp</a>
+      <a class="btn btn-call" href="tel:+919897075136"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8a15.1 15.1 0 006.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 013 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1l-2.3 2.2z"/></svg>Call</a>
+      <a class="btn btn-line" href="#menu">See menu ↓</a>
+    </div>
+    <div class="chips"><span>🌿 100% veg</span><span>📶 Free Wi-Fi</span><span>🛵 Delivery in 3 km</span><span>🪑 Outdoor seating</span></div>
+  </div>
+</section>
+
+<section id="menu"><div class="wrap">
+  <div class="eyebrow">The Menu</div>
+  <h2>Made fresh, served hot.</h2>
+  <p class="lead">Everything is cooked to order in our open kitchen. Tap a section to browse.</p>
+  <div class="tabs" role="tablist">
+    <button class="tab on" data-t="chai">☕ Chai</button>
+    <button class="tab" data-t="coffee">🥤 Coffee & Coolers</button>
+    <button class="tab" data-t="snacks">🥪 Snacks</button>
+    <button class="tab" data-t="maggi">🍜 Maggi Corner</button>
+    <button class="tab" data-t="sweet">🍪 Something Sweet</button>
+  </div>
+
+  <div class="menu-panel on" id="p-chai"><div class="items">
+    <div class="item"><div class="em">🫖</div><div><h3><i class="veg"></i>Adda Special Masala Chai <span class="badge">Bestseller</span></h3><p>Our house blend with fresh ginger, elaichi and a secret masala.</p></div></div>
+    <div class="item"><div class="em">☕</div><div><h3><i class="veg"></i>Cutting Chai</h3><p>The classic half-glass. Strong, sweet, gone in four sips.</p></div></div>
+    <div class="item"><div class="em">🌿</div><div><h3><i class="veg"></i>Gud Adrak Chai</h3><p>Jaggery instead of sugar, extra ginger for the monsoon soul.</p></div></div>
+    <div class="item"><div class="em">🍃</div><div><h3><i class="veg"></i>Lemongrass Green Tea</h3><p>Light, calming, no milk. For the 4 pm slump.</p></div></div>
+    <div class="item"><div class="em">🌹</div><div><h3><i class="veg"></i>Kesar Pista Chai</h3><p>Saffron strands and crushed pistachio. Weekend mood.</p></div></div>
+    <div class="item"><div class="em">🫗</div><div><h3><i class="veg"></i>Chai Flask (serves 6)</h3><p>For your office meeting or the gang at home.</p></div></div>
+  </div></div>
+
+  <div class="menu-panel" id="p-coffee"><div class="items">
+    <div class="item"><div class="em">☕</div><div><h3><i class="veg"></i>South Indian Filter Coffee</h3><p>Decoction brewed every morning, served in a dabarah.</p></div></div>
+    <div class="item"><div class="em">🧋</div><div><h3><i class="veg"></i>Cold Coffee with Ice Cream <span class="badge">Must try</span></h3><p>Thick, frothy, with a scoop of vanilla on top.</p></div></div>
+    <div class="item"><div class="em">🍋</div><div><h3><i class="veg"></i>Masala Nimbu Soda</h3><p>Sweet, salty or mixed. The way your nani made it.</p></div></div>
+    <div class="item"><div class="em">🥭</div><div><h3><i class="veg"></i>Mango Lassi</h3><p>Alphonso pulp, chilled dahi, a pinch of elaichi.</p></div></div>
+  </div></div>
+
+  <div class="menu-panel" id="p-snacks"><div class="items">
+    <div class="item"><div class="em">🥯</div><div><h3><i class="veg"></i>Bun Maska <span class="badge">Bestseller</span></h3><p>Soft bun, generous Amul butter. Dunk it in the chai.</p></div></div>
+    <div class="item"><div class="em">🍞</div><div><h3><i class="veg"></i>Bombay Masala Toast</h3><p>Potato masala, chutney, cheese, grilled crisp.</p></div></div>
+    <div class="item"><div class="em">🥟</div><div><h3><i class="veg"></i>Vada Pav</h3><p>Pune's favourite, with dry garlic chutney and fried mirchi.</p></div></div>
+    <div class="item"><div class="em">🧅</div><div><h3><i class="veg"></i>Kanda Bhaji</h3><p>Crispy onion fritters. Best on rainy evenings.</p></div></div>
+    <div class="item"><div class="em">🥐</div><div><h3><i class="veg"></i>Paneer Tikka Puff</h3><p>Flaky pastry, smoky paneer filling.</p></div></div>
+    <div class="item"><div class="em">🥗</div><div><h3><i class="veg"></i>Poha with Sev</h3><p>Morning special, served till noon.</p></div></div>
+  </div></div>
+
+  <div class="menu-panel" id="p-maggi"><div class="items">
+    <div class="item"><div class="em">🍜</div><div><h3><i class="veg"></i>Classic Masala Maggi</h3><p>Just like hostel nights, but better.</p></div></div>
+    <div class="item"><div class="em">🧀</div><div><h3><i class="veg"></i>Cheese Burst Maggi <span class="badge">Loaded</span></h3><p>Two kinds of cheese and a little chilli flakes.</p></div></div>
+    <div class="item"><div class="em">🌶️</div><div><h3><i class="veg"></i>Schezwan Veg Maggi</h3><p>Desi-Chinese, extra veggies, extra spicy.</p></div></div>
+    <div class="item"><div class="em">🍲</div><div><h3><i class="veg"></i>Tadka Maggi</h3><p>Jeera, curry leaves and a ghee tadka on top.</p></div></div>
+  </div></div>
+
+  <div class="menu-panel" id="p-sweet"><div class="items">
+    <div class="item"><div class="em">🍪</div><div><h3><i class="veg"></i>Osmania Biscuits</h3><p>Salty-sweet, Hyderabad style. Made for chai.</p></div></div>
+    <div class="item"><div class="em">🍫</div><div><h3><i class="veg"></i>Brownie with Hot Fudge</h3><p>Warm, gooey, eggless.</p></div></div>
+    <div class="item"><div class="em">🍰</div><div><h3><i class="veg"></i>Chai Tiramisu Jar</h3><p>Our masala chai, soaked into cream and sponge.</p></div></div>
+  </div></div>
+</div></section>
+
+<section id="gallery" style="padding-top:20px"><div class="wrap">
+  <div class="eyebrow">Inside the Adda</div>
+  <h2>Pull up a chair.</h2>
+  <p class="lead">Fairy lights, mismatched cushions and a wall full of Pune postcards.</p>
+  <div class="gallery">
+    <div class="ph g1 tall reveal"><div class="big">🫖</div><span>Fresh masala chai, every 10 minutes</span></div>
+    <div class="ph g3 reveal"><div class="big">🥯</div><span>Bun maska</span></div>
+    <div class="ph g2 reveal"><div class="big">🪴</div><span>The garden corner</span></div>
+    <div class="ph g5 wide reveal"><div class="big">✨🪑✨</div><span>Evenings under the fairy lights</span></div>
+    <div class="ph g4 reveal"><div class="big">🍜</div><span>Cheese burst Maggi</span></div>
+    <div class="ph g6 reveal"><div class="big">📚</div><span>Free book shelf</span></div>
+  </div>
+</div></section>
+
+<section id="visit" class="dark"><div class="wrap two">
+  <div>
+    <div class="eyebrow">Visit us</div>
+    <h2>Open every single day.</h2>
+    <p class="lead">Morning chai before work, or a late-night Maggi after. We're here.</p>
+    <div class="hours" id="hours">
+      <div class="hrow" data-d="1"><span>Monday</span><span>7:00 am – 11:30 pm</span></div>
+      <div class="hrow" data-d="2"><span>Tuesday</span><span>7:00 am – 11:30 pm</span></div>
+      <div class="hrow" data-d="3"><span>Wednesday</span><span>7:00 am – 11:30 pm</span></div>
+      <div class="hrow" data-d="4"><span>Thursday</span><span>7:00 am – 11:30 pm</span></div>
+      <div class="hrow" data-d="5"><span>Friday</span><span>7:00 am – 12:30 am</span></div>
+      <div class="hrow" data-d="6"><span>Saturday</span><span>8:00 am – 12:30 am</span></div>
+      <div class="hrow" data-d="0"><span>Sunday</span><span>8:00 am – 11:30 pm</span></div>
+    </div>
+  </div>
+  <div>
+    <div class="map"><iframe title="Map of Viman Nagar, Pune" src="https://maps.google.com/maps?q=Viman%20Nagar%2C%20Pune&z=15&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div>
+    <p class="addr">📍 Shop 4, Lane 6, Viman Nagar, Pune 411014<br>Near Phoenix Marketcity · 2 mins from Symbiosis</p>
+    <div class="btns" style="margin-top:14px">
+      <a class="btn btn-call" href="https://www.google.com/maps/dir/?api=1&destination=Viman+Nagar+Pune" target="_blank" rel="noopener">🧭 Get directions</a>
+    </div>
+  </div>
+</div></section>
+
+<section id="reviews"><div class="wrap">
+  <div class="eyebrow">What people say</div>
+  <h2>Loved by Viman Nagar.</h2>
+  <p class="lead">Students, office-goers and night owls, all at one adda.</p>
+  <div class="rev">
+    <div class="quote reveal"><div class="stars">★★★★★</div><p>"Best masala chai in the area, hands down. The bun maska is dangerously good."</p><small>Aditi K. · Google review</small></div>
+    <div class="quote reveal"><div class="stars">★★★★★</div><p>"My go-to WFH spot. Wi-Fi works, staff is sweet, and the cold coffee is thick."</p><small>Rahul M. · Google review</small></div>
+    <div class="quote reveal"><div class="stars">★★★★☆</div><p>"Cheese burst Maggi at midnight after a long shift. That's all you need to know."</p><small>Sneha P. · Google review</small></div>
+  </div>
+  <div class="gcta">
+    <div class="score">4.8 <span class="stars" style="font-size:1.4rem">★★★★★</span></div>
+    <p style="color:var(--muted)">Had a good cup? It takes 30 seconds and helps a small cafe a lot.</p>
+    <a class="btn btn-g" href="https://www.google.com/maps/search/?api=1&query=cafe+Viman+Nagar+Pune" target="_blank" rel="noopener"><svg viewBox="0 0 48 48"><path fill="#4285F4" d="M45 24.5c0-1.6-.1-3.1-.4-4.5H24v8.5h11.8c-.5 2.7-2 5-4.4 6.6v5.5h7.1c4.1-3.8 6.5-9.4 6.5-16.1z"/><path fill="#34A853" d="M24 46c5.9 0 10.9-2 14.5-5.3l-7.1-5.5c-2 1.3-4.5 2.1-7.4 2.1-5.7 0-10.5-3.8-12.2-9H4.5v5.7C8.1 41.2 15.5 46 24 46z"/><path fill="#FBBC05" d="M11.8 28.3c-.4-1.3-.7-2.7-.7-4.3s.3-3 .7-4.3V14H4.5C3 17 2 20.4 2 24s.9 7 2.5 10l7.3-5.7z"/><path fill="#EA4335" d="M24 10.7c3.2 0 6.1 1.1 8.4 3.3l6.3-6.3C34.9 4.2 29.9 2 24 2 15.5 2 8.1 6.8 4.5 14l7.3 5.7c1.7-5.2 6.5-9 12.2-9z"/></svg>Review us on Google</a>
+  </div>
+</div></section>
+
+<footer><div class="wrap">
+  <p>Chai Adda is a fictional cafe. Buttons on this sample connect to Digital Doorway.</p>
+  <a class="dd" href="https://wa.me/919897075136?text=Hi%20Digital%20Doorway%2C%20I%20saw%20the%20cafe%20sample%20and%20want%20a%20website%20like%20this" target="_blank" rel="noopener">Sample website by Digital Doorway · WhatsApp 98970 75136</a>
+</div></footer>
+
+<div class="bar">
+  <a class="btn btn-call" href="tel:+919897075136">📞 Call now</a>
+  <a class="btn btn-wa" href="https://wa.me/919897075136?text=Hi%20Chai%20Adda!%20I%27d%20like%20to%20order%3A%0A1.%20" target="_blank" rel="noopener">💬 Order</a>
+</div>
+
+<script>
+document.querySelectorAll('.tab').forEach(function(t){t.addEventListener('click',function(){
+  document.querySelectorAll('.tab').forEach(function(x){x.classList.remove('on')});
+  document.querySelectorAll('.menu-panel').forEach(function(x){x.classList.remove('on')});
+  t.classList.add('on');document.getElementById('p-'+t.dataset.t).classList.add('on');
+  t.scrollIntoView({behavior:'smooth',inline:'center',block:'nearest'});
+})});
+// open/closed in IST
+(function(){
+  var now=new Date(new Date().toLocaleString('en-US',{timeZone:'Asia/Kolkata'}));
+  var d=now.getDay(),m=now.getHours()*60+now.getMinutes();
+  var row=document.querySelector('.hrow[data-d="'+d+'"]');if(row)row.classList.add('today');
+  var open=(d===6||d===0)?480:420,close=(d===5||d===6)?1470:1410;
+  var isOpen=m>=open&&m<close;
+  // after-midnight spill from Fri/Sat
+  var prev=(d+6)%7;if(!isOpen&&(prev===5||prev===6)&&m<30)isOpen=true;
+  var p=document.getElementById('openPill');
+  if(!isOpen){p.textContent='● Closed now';p.classList.add('closed')}
+})();
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.15});
+document.querySelectorAll('.reveal').forEach(function(el){io.observe(el)});
+</script>
+</body>
+</html>
